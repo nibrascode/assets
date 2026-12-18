@@ -1,0 +1,1654 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-18T00:00:00Z",
+  "manifestUrl": "https://assets.nibrascode.com/tools/manifest.json",
+  "categories": [
+    {
+      "id": "documents",
+      "label": "Sənədlər",
+      "order": 1
+    },
+    {
+      "id": "media",
+      "label": "Media",
+      "order": 2
+    },
+    {
+      "id": "codes",
+      "label": "Kodlar və Proqramlaşdırma",
+      "order": 3
+    },
+    {
+      "id": "productivity",
+      "label": "Məhsuldarlıq",
+      "order": 4
+    },
+    {
+      "id": "utilities",
+      "label": "Sistem və Təhlükəsizlik",
+      "order": 5
+    }
+  ],
+  "sharedAssets": [
+    {
+      "id": "ffmpeg-core-js",
+      "group": "ffmpeg",
+      "filename": "ffmpeg-core.js",
+      "url": "https://assets.nibrascode.com/ffmpeg/ffmpeg-core.js",
+      "bytes": 111804,
+      "sha256": "67a48f11645f85439f3fde4f2119042c16b374b910206b7a7a24f342e28dcae3"
+    },
+    {
+      "id": "ffmpeg-core-wasm",
+      "group": "ffmpeg",
+      "filename": "ffmpeg-core.wasm",
+      "url": "https://assets.nibrascode.com/ffmpeg/ffmpeg-core.wasm",
+      "bytes": 32232419,
+      "sha256": "9f57947a5bd530d8f00c5b3f2cb2a3492faa7e5d823315342d6a8656d0a6b7b7"
+    },
+    {
+      "id": "ocr-core-wasm",
+      "group": "ocr-core",
+      "filename": "core.wasm.js",
+      "url": "https://assets.nibrascode.com/pdf-assets/ocr/core.wasm.js",
+      "bytes": 3896484,
+      "sha256": "eef5f8b2f8e20e150680b20adaec4a60babafee3adbe8a94583c81fee46e8680"
+    },
+    {
+      "id": "ocr-worker",
+      "group": "ocr-core",
+      "filename": "worker.min.js",
+      "url": "https://assets.nibrascode.com/pdf-assets/ocr/worker.min.js",
+      "bytes": 111307,
+      "sha256": "576b7df7e3393e137e51849357c9adb53fe7ac1bb69bfa06cf3d61520f182c6d"
+    },
+    {
+      "id": "font-dejavu",
+      "group": "pdf-fonts",
+      "filename": "DejaVuSans.ttf",
+      "url": "https://assets.nibrascode.com/pdf-assets/fonts/DejaVuSans.ttf",
+      "bytes": 759720,
+      "sha256": "ae7b7855e115a5966d8b1b3f80f254ccc117ec86f9965e202ee2940453837280"
+    },
+    {
+      "id": "font-dejavu-bold",
+      "group": "pdf-fonts",
+      "filename": "DejaVuSans-Bold.ttf",
+      "url": "https://assets.nibrascode.com/pdf-assets/fonts/DejaVuSans-Bold.ttf",
+      "bytes": 708920,
+      "sha256": "5c1247acef7f2b8522a31742c76d6adcb5569bacc0be7ceaa4dc39dd252ce895"
+    },
+    {
+      "id": "font-arabic",
+      "group": "pdf-fonts",
+      "filename": "NotoNaskhArabic-Regular.ttf",
+      "url": "https://assets.nibrascode.com/pdf-assets/fonts/NotoNaskhArabic-Regular.ttf",
+      "bytes": 178388,
+      "sha256": "2f4b88e6ee50fa82c617e2d1d4ba18281cb1c6cd71c3af3ec64970c23995db4b"
+    },
+    {
+      "id": "font-arabic-bold",
+      "group": "pdf-fonts",
+      "filename": "NotoNaskhArabic-Bold.ttf",
+      "url": "https://assets.nibrascode.com/pdf-assets/fonts/NotoNaskhArabic-Bold.ttf",
+      "bytes": 184164,
+      "sha256": "7432f2350487d9f784b47a24526d9fc48f2712bb6c2ff602898b104b0c26ee80"
+    }
+  ],
+  "ocrLanguages": [
+    {
+      "code": "aze",
+      "shortCode": "AZ",
+      "label": "Azerbaijani",
+      "nativeName": "Azərbaycan",
+      "url": "https://assets.nibrascode.com/pdf-assets/ocr/lang/aze.traineddata.gz",
+      "bytes": 1664212,
+      "featured": true,
+      "sha256": "2652f2c25d74582f4dce0dec6fe6f9c4f0ce445c931642cc69db707af04de8a3"
+    },
+    {
+      "code": "tur",
+      "shortCode": "TR",
+      "label": "Turkish",
+      "nativeName": "Türkçe",
+      "url": "https://assets.nibrascode.com/pdf-assets/ocr/lang/tur.traineddata.gz",
+      "bytes": 2141291,
+      "featured": true,
+      "sha256": "384ba0dc28040451b7818d7d60e0a88df0d3003fa5a01d713a468779bc3d8c04"
+    },
+    {
+      "code": "eng",
+      "shortCode": "EN",
+      "label": "English",
+      "nativeName": "English",
+      "url": "https://assets.nibrascode.com/pdf-assets/ocr/lang/eng.traineddata.gz",
+      "bytes": 2952873,
+      "featured": true,
+      "sha256": "45b4cb346724ac1774f1c36f42f182b887bcdb28ebe63e6fff90ac41f3fcff91"
+    },
+    {
+      "code": "rus",
+      "shortCode": "RU",
+      "label": "Russian",
+      "nativeName": "Русский",
+      "url": "https://assets.nibrascode.com/pdf-assets/ocr/lang/rus.traineddata.gz",
+      "bytes": 2679598,
+      "featured": true,
+      "sha256": "f51f5edc992249ff9b70a227b22f242dfa47b2b1bbc7ae0ea74908640c101f6a"
+    },
+    {
+      "code": "ara",
+      "shortCode": "AR",
+      "label": "Arabic",
+      "nativeName": "العربية",
+      "url": "https://assets.nibrascode.com/pdf-assets/ocr/lang/ara.traineddata.gz",
+      "bytes": 1661906,
+      "featured": true,
+      "sha256": "f4746c44b02342dd5b3d4f0198000f47d7c49f1a229e63e0f436c0592dcd9639"
+    },
+    {
+      "code": "deu",
+      "shortCode": "DE",
+      "label": "German",
+      "nativeName": "Deutsch",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/deu.traineddata.gz",
+      "bytes": 1600000
+    },
+    {
+      "code": "fra",
+      "shortCode": "FR",
+      "label": "French",
+      "nativeName": "Français",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/fra.traineddata.gz",
+      "bytes": 1400000
+    },
+    {
+      "code": "spa",
+      "shortCode": "ES",
+      "label": "Spanish",
+      "nativeName": "Español",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/spa.traineddata.gz",
+      "bytes": 1500000
+    },
+    {
+      "code": "ita",
+      "shortCode": "IT",
+      "label": "Italian",
+      "nativeName": "Italiano",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/ita.traineddata.gz",
+      "bytes": 1450000
+    },
+    {
+      "code": "por",
+      "shortCode": "PT",
+      "label": "Portuguese",
+      "nativeName": "Português",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/por.traineddata.gz",
+      "bytes": 1400000
+    },
+    {
+      "code": "fas",
+      "shortCode": "FA",
+      "label": "Persian",
+      "nativeName": "فارسی",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/fas.traineddata.gz",
+      "bytes": 1300000
+    },
+    {
+      "code": "kat",
+      "shortCode": "KA",
+      "label": "Georgian",
+      "nativeName": "ქართული",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/kat.traineddata.gz",
+      "bytes": 1200000
+    },
+    {
+      "code": "ukr",
+      "shortCode": "UK",
+      "label": "Ukrainian",
+      "nativeName": "Українська",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/ukr.traineddata.gz",
+      "bytes": 1700000
+    },
+    {
+      "code": "pol",
+      "shortCode": "PL",
+      "label": "Polish",
+      "nativeName": "Polski",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/pol.traineddata.gz",
+      "bytes": 1650000
+    },
+    {
+      "code": "nld",
+      "shortCode": "NL",
+      "label": "Dutch",
+      "nativeName": "Nederlands",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/nld.traineddata.gz",
+      "bytes": 1550000
+    },
+    {
+      "code": "swe",
+      "shortCode": "SV",
+      "label": "Swedish",
+      "nativeName": "Svenska",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/swe.traineddata.gz",
+      "bytes": 1350000
+    },
+    {
+      "code": "ell",
+      "shortCode": "EL",
+      "label": "Greek",
+      "nativeName": "Ελληνικά",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/ell.traineddata.gz",
+      "bytes": 1450000
+    },
+    {
+      "code": "heb",
+      "shortCode": "HE",
+      "label": "Hebrew",
+      "nativeName": "עברית",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/heb.traineddata.gz",
+      "bytes": 1100000
+    },
+    {
+      "code": "hin",
+      "shortCode": "HI",
+      "label": "Hindi",
+      "nativeName": "हिन्दी",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/hin.traineddata.gz",
+      "bytes": 1500000
+    },
+    {
+      "code": "urd",
+      "shortCode": "UR",
+      "label": "Urdu",
+      "nativeName": "اردو",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/urd.traineddata.gz",
+      "bytes": 1350000
+    },
+    {
+      "code": "chi_sim",
+      "shortCode": "ZH",
+      "label": "Chinese (Simplified)",
+      "nativeName": "简体中文",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/chi_sim.traineddata.gz",
+      "bytes": 2400000
+    },
+    {
+      "code": "chi_tra",
+      "shortCode": "ZHT",
+      "label": "Chinese (Traditional)",
+      "nativeName": "繁體中文",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/chi_tra.traineddata.gz",
+      "bytes": 2350000
+    },
+    {
+      "code": "jpn",
+      "shortCode": "JA",
+      "label": "Japanese",
+      "nativeName": "日本語",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/jpn.traineddata.gz",
+      "bytes": 2500000
+    },
+    {
+      "code": "kor",
+      "shortCode": "KO",
+      "label": "Korean",
+      "nativeName": "한국어",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/kor.traineddata.gz",
+      "bytes": 1900000
+    },
+    {
+      "code": "vie",
+      "shortCode": "VI",
+      "label": "Vietnamese",
+      "nativeName": "Tiếng Việt",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/vie.traineddata.gz",
+      "bytes": 1250000
+    },
+    {
+      "code": "ind",
+      "shortCode": "ID",
+      "label": "Indonesian",
+      "nativeName": "Bahasa Indonesia",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/ind.traineddata.gz",
+      "bytes": 1200000
+    },
+    {
+      "code": "tha",
+      "shortCode": "TH",
+      "label": "Thai",
+      "nativeName": "ไทย",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/tha.traineddata.gz",
+      "bytes": 1350000
+    },
+    {
+      "code": "kaz",
+      "shortCode": "KK",
+      "label": "Kazakh",
+      "nativeName": "Қазақша",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/kaz.traineddata.gz",
+      "bytes": 1450000
+    },
+    {
+      "code": "uzb",
+      "shortCode": "UZ",
+      "label": "Uzbek",
+      "nativeName": "Oʻzbekcha",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/uzb.traineddata.gz",
+      "bytes": 1300000
+    },
+    {
+      "code": "ces",
+      "shortCode": "CS",
+      "label": "Czech",
+      "nativeName": "Čeština",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/ces.traineddata.gz",
+      "bytes": 1500000
+    },
+    {
+      "code": "ron",
+      "shortCode": "RO",
+      "label": "Romanian",
+      "nativeName": "Română",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/ron.traineddata.gz",
+      "bytes": 1400000
+    },
+    {
+      "code": "hun",
+      "shortCode": "HU",
+      "label": "Hungarian",
+      "nativeName": "Magyar",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/hun.traineddata.gz",
+      "bytes": 1550000
+    },
+    {
+      "code": "fin",
+      "shortCode": "FI",
+      "label": "Finnish",
+      "nativeName": "Suomi",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/fin.traineddata.gz",
+      "bytes": 1500000
+    },
+    {
+      "code": "dan",
+      "shortCode": "DA",
+      "label": "Danish",
+      "nativeName": "Dansk",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/dan.traineddata.gz",
+      "bytes": 1350000
+    },
+    {
+      "code": "nor",
+      "shortCode": "NO",
+      "label": "Norwegian",
+      "nativeName": "Norsk",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/nor.traineddata.gz",
+      "bytes": 1350000
+    },
+    {
+      "code": "bul",
+      "shortCode": "BG",
+      "label": "Bulgarian",
+      "nativeName": "Български",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/bul.traineddata.gz",
+      "bytes": 1450000
+    },
+    {
+      "code": "srp",
+      "shortCode": "SR",
+      "label": "Serbian",
+      "nativeName": "Српски",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/srp.traineddata.gz",
+      "bytes": 1400000
+    },
+    {
+      "code": "hrv",
+      "shortCode": "HR",
+      "label": "Croatian",
+      "nativeName": "Hrvatski",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/hrv.traineddata.gz",
+      "bytes": 1350000
+    },
+    {
+      "code": "slk",
+      "shortCode": "SK",
+      "label": "Slovak",
+      "nativeName": "Slovenčina",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/slk.traineddata.gz",
+      "bytes": 1450000
+    },
+    {
+      "code": "lit",
+      "shortCode": "LT",
+      "label": "Lithuanian",
+      "nativeName": "Lietuvių",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/lit.traineddata.gz",
+      "bytes": 1350000
+    },
+    {
+      "code": "lav",
+      "shortCode": "LV",
+      "label": "Latvian",
+      "nativeName": "Latviešu",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/lav.traineddata.gz",
+      "bytes": 1350000
+    },
+    {
+      "code": "est",
+      "shortCode": "ET",
+      "label": "Estonian",
+      "nativeName": "Eesti",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/est.traineddata.gz",
+      "bytes": 1350000
+    },
+    {
+      "code": "sqi",
+      "shortCode": "SQ",
+      "label": "Albanian",
+      "nativeName": "Shqip",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/sqi.traineddata.gz",
+      "bytes": 1250000
+    },
+    {
+      "code": "bos",
+      "shortCode": "BS",
+      "label": "Bosnian",
+      "nativeName": "Bosanski",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/bos.traineddata.gz",
+      "bytes": 1250000
+    },
+    {
+      "code": "mkd",
+      "shortCode": "MK",
+      "label": "Macedonian",
+      "nativeName": "Македонски",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/mkd.traineddata.gz",
+      "bytes": 1300000
+    },
+    {
+      "code": "bel",
+      "shortCode": "BE",
+      "label": "Belarusian",
+      "nativeName": "Беларуская",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/bel.traineddata.gz",
+      "bytes": 1400000
+    },
+    {
+      "code": "ben",
+      "shortCode": "BN",
+      "label": "Bengali",
+      "nativeName": "বাংলা",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/ben.traineddata.gz",
+      "bytes": 1450000
+    },
+    {
+      "code": "tam",
+      "shortCode": "TA",
+      "label": "Tamil",
+      "nativeName": "தமிழ்",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/tam.traineddata.gz",
+      "bytes": 1350000
+    },
+    {
+      "code": "tel",
+      "shortCode": "TE",
+      "label": "Telugu",
+      "nativeName": "తెలుగు",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/tel.traineddata.gz",
+      "bytes": 1350000
+    },
+    {
+      "code": "msa",
+      "shortCode": "MS",
+      "label": "Malay",
+      "nativeName": "Bahasa Melayu",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/msa.traineddata.gz",
+      "bytes": 1200000
+    },
+    {
+      "code": "tgl",
+      "shortCode": "TL",
+      "label": "Tagalog",
+      "nativeName": "Tagalog",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/tgl.traineddata.gz",
+      "bytes": 1150000
+    },
+    {
+      "code": "swa",
+      "shortCode": "SW",
+      "label": "Swahili",
+      "nativeName": "Kiswahili",
+      "url": "https://cdn.jsdelivr.net/gh/naptha/tessdata@gh-pages/4.0.0_fast/swa.traineddata.gz",
+      "bytes": 1150000
+    }
+  ],
+  "packs": [
+    {
+      "id": "pdf-tools",
+      "name": "PDF Alətləri",
+      "subtitle": "35 alət · Birləşdir, böl, sıx, imzala, çevir...",
+      "categoryId": "documents",
+      "accentColor": "#E5484D",
+      "icon": "pdf",
+      "version": "1.0.0",
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/pdf-tools.zip",
+      "fallbackWebUrl": "https://nibrascode.com/pdf",
+      "bundleBytes": 10949,
+      "sharedAssetIds": [
+        "font-dejavu",
+        "font-dejavu-bold",
+        "font-arabic",
+        "font-arabic-bold"
+      ],
+      "status": "available",
+      "tools": [
+        {
+          "id": "pdf-merge",
+          "name": "PDF birləşdir",
+          "path": "/merge",
+          "keywords": [
+            "merge",
+            "combine"
+          ]
+        },
+        {
+          "id": "pdf-split",
+          "name": "PDF böl",
+          "path": "/split",
+          "keywords": [
+            "split",
+            "cut"
+          ]
+        },
+        {
+          "id": "pdf-compress",
+          "name": "PDF sıx",
+          "path": "/compress",
+          "keywords": [
+            "compress",
+            "shrink"
+          ]
+        },
+        {
+          "id": "pdf-rotate",
+          "name": "Səhifə fırlat",
+          "path": "/rotate",
+          "keywords": [
+            "rotate"
+          ]
+        },
+        {
+          "id": "pdf-protect",
+          "name": "Şifrə ilə qoru",
+          "path": "/protect",
+          "keywords": [
+            "password",
+            "lock"
+          ]
+        },
+        {
+          "id": "pdf-unlock",
+          "name": "Şifrəni aç",
+          "path": "/unlock",
+          "keywords": [
+            "unlock",
+            "decrypt"
+          ]
+        },
+        {
+          "id": "pdf-watermark",
+          "name": "Su nişanı əlavə et",
+          "path": "/watermark",
+          "keywords": [
+            "watermark"
+          ]
+        },
+        {
+          "id": "pdf-page-numbers",
+          "name": "Səhifə nömrələri",
+          "path": "/page-numbers",
+          "keywords": [
+            "numbers"
+          ]
+        },
+        {
+          "id": "pdf-pages",
+          "name": "Səhifələri idarə et",
+          "path": "/pages",
+          "keywords": [
+            "reorder",
+            "delete"
+          ]
+        },
+        {
+          "id": "pdf-extract-pages",
+          "name": "Səhifə çıxar",
+          "path": "/extract-pages",
+          "keywords": [
+            "extract"
+          ]
+        },
+        {
+          "id": "pdf-crop",
+          "name": "PDF kəs",
+          "path": "/crop",
+          "keywords": [
+            "crop",
+            "trim"
+          ]
+        },
+        {
+          "id": "pdf-sign",
+          "name": "İmza əlavə et",
+          "path": "/sign",
+          "keywords": [
+            "signature",
+            "sign"
+          ]
+        },
+        {
+          "id": "pdf-redact",
+          "name": "Məlumatı gizlət (Redact)",
+          "path": "/redact",
+          "keywords": [
+            "redact",
+            "hide"
+          ]
+        },
+        {
+          "id": "pdf-compare",
+          "name": "PDF müqayisə et",
+          "path": "/compare",
+          "keywords": [
+            "diff",
+            "compare"
+          ]
+        },
+        {
+          "id": "pdf-batch",
+          "name": "Toplu emal",
+          "path": "/batch",
+          "keywords": [
+            "batch",
+            "bulk"
+          ]
+        },
+        {
+          "id": "pdf-image-pdf",
+          "name": "Şəkildən PDF",
+          "path": "/image-pdf",
+          "keywords": [
+            "jpg",
+            "png",
+            "to pdf"
+          ]
+        },
+        {
+          "id": "pdf-pdf-image",
+          "name": "PDF-dən şəkil",
+          "path": "/pdf-image",
+          "keywords": [
+            "to jpg",
+            "to png"
+          ]
+        },
+        {
+          "id": "pdf-word-pdf",
+          "name": "Word-dən PDF",
+          "path": "/word-pdf",
+          "keywords": [
+            "docx",
+            "word"
+          ]
+        },
+        {
+          "id": "pdf-pdf-word",
+          "name": "PDF-dən Word",
+          "path": "/pdf-word",
+          "keywords": [
+            "docx",
+            "word"
+          ]
+        },
+        {
+          "id": "pdf-excel-pdf",
+          "name": "Excel/CSV-dən PDF",
+          "path": "/excel-pdf",
+          "keywords": [
+            "xlsx",
+            "csv"
+          ]
+        },
+        {
+          "id": "pdf-pdf-excel",
+          "name": "PDF-dən Excel",
+          "path": "/pdf-excel",
+          "keywords": [
+            "xlsx",
+            "excel"
+          ]
+        },
+        {
+          "id": "pdf-ppt-pdf",
+          "name": "PowerPoint-dən PDF",
+          "path": "/ppt-pdf",
+          "keywords": [
+            "pptx",
+            "slides"
+          ]
+        },
+        {
+          "id": "pdf-pdf-ppt",
+          "name": "PDF-dən PowerPoint",
+          "path": "/pdf-ppt",
+          "keywords": [
+            "pptx",
+            "slides"
+          ]
+        },
+        {
+          "id": "pdf-excel-csv",
+          "name": "Excel-dən CSV",
+          "path": "/excel-csv",
+          "keywords": [
+            "csv",
+            "excel"
+          ]
+        },
+        {
+          "id": "pdf-csv-excel",
+          "name": "CSV-dən Excel",
+          "path": "/csv-excel",
+          "keywords": [
+            "csv",
+            "excel"
+          ]
+        },
+        {
+          "id": "pdf-write-pdf",
+          "name": "Sadə PDF redaktor",
+          "path": "/write-pdf",
+          "keywords": [
+            "editor",
+            "write"
+          ]
+        },
+        {
+          "id": "pdf-scan",
+          "name": "Sənəd skan et",
+          "path": "/scan",
+          "keywords": [
+            "scan",
+            "camera"
+          ]
+        },
+        {
+          "id": "pdf-preview",
+          "name": "PDF önizləmə",
+          "path": "/preview",
+          "keywords": [
+            "viewer",
+            "preview"
+          ]
+        },
+        {
+          "id": "pdf-grayscale",
+          "name": "Ağ-qara PDF",
+          "path": "/grayscale",
+          "keywords": [
+            "grayscale",
+            "bw"
+          ]
+        },
+        {
+          "id": "pdf-flatten",
+          "name": "PDF düzəlt (Flatten)",
+          "path": "/flatten",
+          "keywords": [
+            "flatten"
+          ]
+        },
+        {
+          "id": "pdf-metadata",
+          "name": "PDF metadata",
+          "path": "/metadata",
+          "keywords": [
+            "metadata",
+            "info"
+          ]
+        },
+        {
+          "id": "pdf-invoice",
+          "name": "Faktura (Invoice) PDF",
+          "path": "/invoice",
+          "keywords": [
+            "invoice",
+            "bill"
+          ]
+        },
+        {
+          "id": "pdf-url-pdf",
+          "name": "Veb səhifədən PDF",
+          "path": "/url-pdf",
+          "keywords": [
+            "url",
+            "webpage"
+          ]
+        },
+        {
+          "id": "pdf-ocr",
+          "name": "Mətn tanı (OCR)",
+          "path": "/ocr",
+          "keywords": [
+            "ocr",
+            "text"
+          ]
+        },
+        {
+          "id": "pdf-pdf-ocr",
+          "name": "Axtarıla bilən OCR PDF",
+          "path": "/pdf-ocr",
+          "keywords": [
+            "searchable",
+            "ocr"
+          ]
+        }
+      ],
+      "bundleSha256": "209a48afca8b3081af8fb4700bd72ce61d06378276d8c93c5c604683fc1f8e02"
+    },
+    {
+      "id": "ocr-tools",
+      "name": "OCR (Bütün dillər)",
+      "subtitle": "Şəkil və PDF-dən dəqiq mətn tanıma · Dil paketləri",
+      "categoryId": "documents",
+      "accentColor": "#EAB308",
+      "icon": "ocr",
+      "version": "1.0.0",
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/ocr-tools.zip",
+      "fallbackWebUrl": "https://nibrascode.com/pdf/ocr",
+      "bundleBytes": 8171,
+      "sharedAssetIds": [
+        "ocr-core-wasm",
+        "ocr-worker"
+      ],
+      "status": "available",
+      "supportsOcrLanguages": true,
+      "tools": [
+        {
+          "id": "ocr-image",
+          "name": "Şəkildən mətn çıxar",
+          "path": "#home",
+          "keywords": [
+            "ocr",
+            "scan",
+            "text",
+            "image"
+          ]
+        },
+        {
+          "id": "ocr-pdf",
+          "name": "PDF-dən OCR mətn çıxar",
+          "path": "/../pdf-ocr",
+          "keywords": [
+            "pdf",
+            "ocr",
+            "searchable"
+          ]
+        }
+      ],
+      "bundleSha256": "f79b54c2a20d98c14d4774139df206b82f5becc781ca8f485ab5ea63a6377e60"
+    },
+    {
+      "id": "scanner-tools",
+      "name": "Sənəd Skaneri",
+      "subtitle": "Kənar düzəltmə, kitab, qəbz və vəsiqə, axtarıla bilən PDF, OCR→Word",
+      "categoryId": "documents",
+      "accentColor": "#F97316",
+      "icon": "scanner",
+      "version": "1.0.0",
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/scanner-tools.zip",
+      "fallbackWebUrl": "https://nibrascode.com/pdf/scan",
+      "bundleBytes": 10573,
+      "sharedAssetIds": [
+        "ocr-core-wasm",
+        "ocr-worker",
+        "font-dejavu",
+        "font-arabic"
+      ],
+      "status": "available",
+      "supportsOcrLanguages": true,
+      "tools": [
+        {
+          "id": "scan-edge",
+          "name": "Kənar düzəltmə (Edge)",
+          "path": "#home",
+          "keywords": [
+            "scan",
+            "edge",
+            "perspective",
+            "document"
+          ]
+        },
+        {
+          "id": "scan-book",
+          "name": "Kitab rejimi",
+          "path": "#book",
+          "keywords": [
+            "book",
+            "split",
+            "pages",
+            "kitab"
+          ]
+        },
+        {
+          "id": "scan-receipt-id",
+          "name": "Qəbz və şəxsiyyət vəsiqəsi",
+          "path": "#id",
+          "keywords": [
+            "receipt",
+            "id",
+            "card",
+            "qəbz",
+            "vəsiqə"
+          ]
+        },
+        {
+          "id": "scan-searchable-pdf",
+          "name": "Axtarıla bilən PDF",
+          "path": "/../pdf-ocr",
+          "keywords": [
+            "searchable",
+            "pdf",
+            "ocr"
+          ]
+        },
+        {
+          "id": "scan-ocr-word",
+          "name": "OCR → Word (DOCX)",
+          "path": "/../pdf-word",
+          "keywords": [
+            "word",
+            "docx",
+            "ocr"
+          ]
+        }
+      ],
+      "bundleSha256": "85770c89d2dbbd24ece81ecbb7572fc29f6c10b222e0675c98249b61de8cc6c5"
+    },
+    {
+      "id": "archive-tools",
+      "name": "Arxiv Alətləri (ZIP)",
+      "subtitle": "ZIP yarat, çıxar, şifrəli arxiv, məzmun önizləmə",
+      "categoryId": "documents",
+      "accentColor": "#D97706",
+      "icon": "archive",
+      "version": "1.0.0",
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/archive-tools.zip",
+      "fallbackWebUrl": "https://nibrascode.com/zip",
+      "bundleBytes": 10434,
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "zip-create",
+          "name": "ZIP arxivi yarat",
+          "path": "#home",
+          "keywords": [
+            "zip",
+            "compress",
+            "archive",
+            "create"
+          ]
+        },
+        {
+          "id": "zip-extract",
+          "name": "ZIP arxivini çıxar",
+          "path": "#extract",
+          "keywords": [
+            "unzip",
+            "extract",
+            "archive"
+          ]
+        },
+        {
+          "id": "zip-password",
+          "name": "Şifrəli ZIP arxivi",
+          "path": "#password",
+          "keywords": [
+            "password",
+            "encrypt",
+            "aes",
+            "zip"
+          ]
+        }
+      ],
+      "bundleSha256": "c39d643f2f62ac1caaf57fd9eb8348fa6cc62ec443076a870f08a4e4edb7af88"
+    },
+    {
+      "id": "image-tools",
+      "name": "Şəkil Alətləri",
+      "subtitle": "Sıx, ölçü dəyiş, format çevir, kəs, arxa planı sil",
+      "categoryId": "media",
+      "accentColor": "#10B981",
+      "icon": "image",
+      "version": "1.0.0",
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/image-tools.zip",
+      "fallbackWebUrl": "https://nibrascode.com/image",
+      "bundleBytes": 9273,
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "image-compress",
+          "name": "Şəkil sıx",
+          "path": "#home",
+          "keywords": [
+            "compress",
+            "optimize",
+            "jpg"
+          ]
+        },
+        {
+          "id": "image-resize",
+          "name": "Ölçü dəyiş",
+          "path": "/resize",
+          "keywords": [
+            "resize",
+            "dimensions"
+          ]
+        },
+        {
+          "id": "image-convert",
+          "name": "Format çevir (PNG/JPG/WebP)",
+          "path": "/convert",
+          "keywords": [
+            "convert",
+            "webp",
+            "png",
+            "jpg"
+          ]
+        },
+        {
+          "id": "image-edit",
+          "name": "Kəs, fırlat, çevir",
+          "path": "/edit",
+          "keywords": [
+            "crop",
+            "rotate",
+            "flip"
+          ]
+        },
+        {
+          "id": "image-bg-remove",
+          "name": "Arxa planı sil",
+          "path": "/../erase",
+          "keywords": [
+            "background",
+            "remove",
+            "erase",
+            "png"
+          ]
+        }
+      ],
+      "bundleSha256": "672877645e0c0be970400deefd7dc98a135041028957d70da0b778b26999c6c4"
+    },
+    {
+      "id": "video-tools",
+      "name": "Video Alətləri",
+      "subtitle": "Kəs, çevir, birləşdir, səs çıxar, sıx, səssiz et",
+      "categoryId": "media",
+      "accentColor": "#2F6BFF",
+      "icon": "video",
+      "version": "1.0.0",
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/video-tools.zip",
+      "fallbackWebUrl": "https://nibrascode.com/video",
+      "bundleBytes": 8068,
+      "sharedAssetIds": [
+        "ffmpeg-core-js",
+        "ffmpeg-core-wasm"
+      ],
+      "status": "available",
+      "tools": [
+        {
+          "id": "video-trim",
+          "name": "Video kəs (Trim)",
+          "path": "/trim",
+          "keywords": [
+            "trim",
+            "cut"
+          ]
+        },
+        {
+          "id": "video-convert",
+          "name": "Format çevir (MP4/WebM/GIF)",
+          "path": "/convert",
+          "keywords": [
+            "mp4",
+            "webm",
+            "gif"
+          ]
+        },
+        {
+          "id": "video-merge",
+          "name": "Videoları birləşdir",
+          "path": "/merge",
+          "keywords": [
+            "merge",
+            "join"
+          ]
+        },
+        {
+          "id": "video-audio",
+          "name": "Səs çıxar (MP3/M4A/WAV)",
+          "path": "/audio",
+          "keywords": [
+            "mp3",
+            "audio",
+            "extract"
+          ]
+        },
+        {
+          "id": "video-compress",
+          "name": "Video sıx",
+          "path": "/compress",
+          "keywords": [
+            "compress",
+            "smaller"
+          ]
+        },
+        {
+          "id": "video-crop",
+          "name": "Video kəs (9:16, 1:1, 16:9)",
+          "path": "/crop",
+          "keywords": [
+            "crop",
+            "aspect"
+          ]
+        },
+        {
+          "id": "video-resize",
+          "name": "Ölçü dəyiş (1080p/720p)",
+          "path": "/resize",
+          "keywords": [
+            "resize",
+            "resolution"
+          ]
+        },
+        {
+          "id": "video-mute",
+          "name": "Videonu səssiz et",
+          "path": "/mute",
+          "keywords": [
+            "mute",
+            "silent"
+          ]
+        }
+      ],
+      "bundleSha256": "098772cea6087dfa1e6b6302c33e0430f5d11e81fbc9aee583ff35a80699de79"
+    },
+    {
+      "id": "audio-tools",
+      "name": "Səs Alətləri",
+      "subtitle": "Səs yaz, kəs, format çevir, səs-küy azaldılması",
+      "categoryId": "media",
+      "accentColor": "#EC4899",
+      "icon": "audio",
+      "version": "1.0.0",
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/audio-tools.zip",
+      "fallbackWebUrl": "https://nibrascode.com/audio",
+      "bundleBytes": 9090,
+      "sharedAssetIds": [
+        "ffmpeg-core-js",
+        "ffmpeg-core-wasm"
+      ],
+      "status": "available",
+      "tools": [
+        {
+          "id": "audio-record",
+          "name": "Səs yaz",
+          "path": "#home",
+          "keywords": [
+            "record",
+            "voice",
+            "mic",
+            "səs"
+          ]
+        },
+        {
+          "id": "audio-trim",
+          "name": "Səs kəs (Trim)",
+          "path": "#trim",
+          "keywords": [
+            "trim",
+            "cut",
+            "audio"
+          ]
+        },
+        {
+          "id": "audio-convert",
+          "name": "Format çevir (MP3/WAV/M4A)",
+          "path": "#convert",
+          "keywords": [
+            "mp3",
+            "wav",
+            "m4a",
+            "convert"
+          ]
+        },
+        {
+          "id": "audio-denoise",
+          "name": "Səs-küy azaldılması",
+          "path": "#denoise",
+          "keywords": [
+            "noise",
+            "denoise",
+            "clean",
+            "səs-küy"
+          ]
+        }
+      ],
+      "bundleSha256": "685e3f7dbfd39c7a08282e9a4f2efaf6fd518fed33fc77fff98c281b40a67049"
+    },
+    {
+      "id": "qr-tools",
+      "name": "QR Alətləri",
+      "subtitle": "Yarat, skan et, Wi-Fi, vCard, WhatsApp, barkod...",
+      "categoryId": "codes",
+      "accentColor": "#8B5CF6",
+      "icon": "qr",
+      "version": "1.0.0",
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/qr-tools.zip",
+      "fallbackWebUrl": "https://nibrascode.com/qr",
+      "bundleBytes": 12136,
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "qr-generate",
+          "name": "QR yarat (URL, mətn, logo)",
+          "path": "#home",
+          "keywords": [
+            "qr",
+            "url",
+            "text",
+            "logo",
+            "svg",
+            "png"
+          ]
+        },
+        {
+          "id": "qr-scan",
+          "name": "QR və barkod skan et",
+          "path": "#scan",
+          "keywords": [
+            "scan",
+            "camera",
+            "decode"
+          ]
+        },
+        {
+          "id": "qr-wifi",
+          "name": "Wi-Fi QR kodu",
+          "path": "/../wifi",
+          "keywords": [
+            "wifi",
+            "network"
+          ]
+        },
+        {
+          "id": "qr-vcard",
+          "name": "Əlaqə QR kodu (vCard)",
+          "path": "/../vcard",
+          "keywords": [
+            "vcard",
+            "contact"
+          ]
+        },
+        {
+          "id": "qr-whatsapp",
+          "name": "WhatsApp / SMS / E-poçt QR",
+          "path": "#social",
+          "keywords": [
+            "whatsapp",
+            "sms",
+            "email",
+            "event"
+          ]
+        },
+        {
+          "id": "qr-barcode",
+          "name": "Barkod (EAN, UPC, Code128)",
+          "path": "#barcode",
+          "keywords": [
+            "barcode",
+            "ean",
+            "upc",
+            "code128"
+          ]
+        }
+      ],
+      "bundleSha256": "b9c855a80ee7860443e5e10e9888e4fc8ae0c8cf46709bcbfd0a46fe9df20f1d"
+    },
+    {
+      "id": "codelab-tools",
+      "name": "Kod Laboratoriyası (KODXANA)",
+      "subtitle": "Oflayn HTML, JavaScript, Python və SQL icraçısı",
+      "categoryId": "codes",
+      "accentColor": "#06B6D4",
+      "icon": "code",
+      "version": "1.0.0",
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/codelab-tools.zip",
+      "fallbackWebUrl": "https://nibrascode.com/studio",
+      "bundleBytes": 8902,
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "codelab-html",
+          "name": "HTML / CSS / JS canlı önizləmə",
+          "path": "#home",
+          "keywords": [
+            "html",
+            "css",
+            "js",
+            "javascript",
+            "kodxana"
+          ]
+        },
+        {
+          "id": "codelab-python",
+          "name": "Python icraçısı",
+          "path": "#python",
+          "keywords": [
+            "python",
+            "py",
+            "script"
+          ]
+        },
+        {
+          "id": "codelab-sql",
+          "name": "SQL sorğu laboratoriyası",
+          "path": "#sql",
+          "keywords": [
+            "sql",
+            "sqlite",
+            "database"
+          ]
+        }
+      ],
+      "bundleSha256": "6459c63dd1b60ff3094e0f078dbe812bef206ce87c3468513d9cfa974f3a6238"
+    },
+    {
+      "id": "notes-planner-tools",
+      "name": "Qeydlər və Planlayıcı",
+      "subtitle": "Qeydlər, gündəlik və həftəlik planlayıcı, çatdan qeyd",
+      "categoryId": "productivity",
+      "accentColor": "#F59E0B",
+      "icon": "notes",
+      "version": "1.0.0",
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/notes-planner-tools.zip",
+      "fallbackWebUrl": "https://nibrascode.com/planner",
+      "bundleBytes": 8947,
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "notes-quick",
+          "name": "Qeydlər dəftəri",
+          "path": "#notes",
+          "keywords": [
+            "note",
+            "notebook",
+            "qeyd",
+            "markdown"
+          ]
+        },
+        {
+          "id": "planner-daily",
+          "name": "Gündəlik planlayıcı",
+          "path": "#home",
+          "keywords": [
+            "plan",
+            "daily",
+            "todo",
+            "gündəlik"
+          ]
+        },
+        {
+          "id": "planner-weekly",
+          "name": "Həftəlik planlayıcı",
+          "path": "#weekly",
+          "keywords": [
+            "weekly",
+            "schedule",
+            "həftəlik"
+          ]
+        }
+      ],
+      "bundleSha256": "42298540c294df7b4284962576a9f7c8997664ea41c1a14469b4e5b9e361d143"
+    },
+    {
+      "id": "text-tools",
+      "name": "Mətn Alətləri",
+      "subtitle": "Söz/simvol sayğacı, tərcümə, mətndən səsə (TTS), səsdən mətnə (STT)",
+      "categoryId": "productivity",
+      "accentColor": "#3B82F6",
+      "icon": "text",
+      "version": "1.0.0",
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/text-tools.zip",
+      "fallbackWebUrl": "https://nibrascode.com/soz-sayi",
+      "bundleBytes": 8944,
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "text-counter",
+          "name": "Söz və simvol sayğacı",
+          "path": "#home",
+          "keywords": [
+            "word",
+            "count",
+            "character",
+            "söz",
+            "simvol"
+          ]
+        },
+        {
+          "id": "text-translate",
+          "name": "Mətn tərcüməsi",
+          "path": "#translate",
+          "keywords": [
+            "translate",
+            "tərcümə",
+            "language"
+          ]
+        },
+        {
+          "id": "text-tts",
+          "name": "Mətndən səsə (TTS)",
+          "path": "#tts",
+          "keywords": [
+            "tts",
+            "speak",
+            "voice",
+            "səs"
+          ]
+        },
+        {
+          "id": "text-stt",
+          "name": "Səsdən mətnə (STT)",
+          "path": "#stt",
+          "keywords": [
+            "stt",
+            "dictate",
+            "speech",
+            "transcribe"
+          ]
+        }
+      ],
+      "bundleSha256": "3944c5784339985f7f06f5046c82f60d5847e4da1be457aa725426a06190842a"
+    },
+    {
+      "id": "converter-tools",
+      "name": "Vahid və Valyuta Çeviricisi",
+      "subtitle": "Uzunluq, çəki, temperatur və oflayn keşli valyuta məzənnələri",
+      "categoryId": "productivity",
+      "accentColor": "#14B8A6",
+      "icon": "converter",
+      "version": "1.0.0",
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/converter-tools.zip",
+      "fallbackWebUrl": "https://nibrascode.com/calc",
+      "bundleBytes": 8819,
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "conv-currency",
+          "name": "Valyuta çeviricisi (AZN/USD/EUR)",
+          "path": "#currency",
+          "keywords": [
+            "currency",
+            "valyuta",
+            "azn",
+            "usd",
+            "eur",
+            "məzənnə"
+          ]
+        },
+        {
+          "id": "conv-units",
+          "name": "Vahid çeviricisi (uzunluq, çəki, °C)",
+          "path": "#home",
+          "keywords": [
+            "unit",
+            "vahid",
+            "kg",
+            "km",
+            "temperature"
+          ]
+        }
+      ],
+      "bundleSha256": "06d478ca02b2af55b9efcce78bd9e698ee0e4769cda88e5621abb4010f33b484"
+    },
+    {
+      "id": "password-tools",
+      "name": "Şifrə Generatoru",
+      "subtitle": "Lokal, kriptoqrafik təhlükəsiz şifrə və parol ifadəsi",
+      "categoryId": "utilities",
+      "accentColor": "#22C55E",
+      "icon": "password",
+      "version": "1.0.0",
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/password-tools.zip",
+      "fallbackWebUrl": "https://nibrascode.com/calc",
+      "bundleBytes": 9021,
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "pwd-generate",
+          "name": "Təhlükəsiz şifrə yarat",
+          "path": "#home",
+          "keywords": [
+            "password",
+            "şifrə",
+            "random",
+            "crypto",
+            "parol"
+          ]
+        },
+        {
+          "id": "pwd-passphrase",
+          "name": "Parol ifadəsi və güc yoxla",
+          "path": "#strength",
+          "keywords": [
+            "passphrase",
+            "strength",
+            "entropy"
+          ]
+        }
+      ],
+      "bundleSha256": "ffeaecf7b40a9fde305449dfccb8785643911329c6a44bb365964e3b48683f25"
+    },
+    {
+      "id": "cleaner-tools",
+      "name": "Fayl Təmizləyici",
+      "subtitle": "Böyük və təkrarlanan faylları tap, təsdiqlə təmizlə",
+      "categoryId": "utilities",
+      "accentColor": "#EF4444",
+      "icon": "cleaner",
+      "version": "1.0.0",
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/cleaner-tools.zip",
+      "fallbackWebUrl": "https://nibrascode.com/filecheck",
+      "bundleBytes": 8360,
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "cleaner-large",
+          "name": "Böyük faylları tap",
+          "path": "#home",
+          "keywords": [
+            "large",
+            "storage",
+            "space",
+            "təmizlə",
+            "böyük"
+          ]
+        },
+        {
+          "id": "cleaner-duplicates",
+          "name": "Təkrarlanan fayllar",
+          "path": "#duplicates",
+          "keywords": [
+            "duplicate",
+            "təkrar",
+            "clean"
+          ]
+        }
+      ],
+      "bundleSha256": "b22ea9f3e7bec30bdf1e992f6f0e043a0dbb2586f59928048c02af42f731acff"
+    },
+    {
+      "id": "device-info-tools",
+      "name": "Cihaz Məlumatı",
+      "subtitle": "Model, OS, yaddaş, disk, ekran və sistem göstəriciləri",
+      "categoryId": "utilities",
+      "accentColor": "#6366F1",
+      "icon": "device",
+      "version": "1.0.0",
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/device-info-tools.zip",
+      "fallbackWebUrl": "https://nibrascode.com/telefon",
+      "bundleBytes": 7913,
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "device-overview",
+          "name": "Cihaz və OS məlumatı",
+          "path": "#home",
+          "keywords": [
+            "device",
+            "cihaz",
+            "model",
+            "os",
+            "system",
+            "cpu"
+          ]
+        },
+        {
+          "id": "device-storage",
+          "name": "Yaddaş və disk vəziyyəti",
+          "path": "#storage",
+          "keywords": [
+            "storage",
+            "disk",
+            "memory",
+            "ram"
+          ]
+        }
+      ],
+      "bundleSha256": "26aeff25ba29af99367a619803c9bab91232347b15c1d21555f6d44f790a9958"
+    }
+  ]
+}
