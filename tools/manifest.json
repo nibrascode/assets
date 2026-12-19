@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T00:00:00Z",
+  "updatedAt": "2026-12-18T16:00:00Z",
   "manifestUrl": "https://assets.nibrascode.com/tools/manifest.json",
   "categories": [
     {
@@ -1649,6 +1649,686 @@
         }
       ],
       "bundleSha256": "26aeff25ba29af99367a619803c9bab91232347b15c1d21555f6d44f790a9958"
+    },
+    {
+      "id": "table-tools",
+      "name": "Cədvəl və Data Alətləri",
+      "subtitle": "CSV, TSV, JSON və XLSX çevirmə, təmizləmə və bölmə",
+      "categoryId": "documents",
+      "accentColor": "#10B981",
+      "icon": "table",
+      "version": "1.0.0",
+      "fallbackWebUrl": "https://nibrascode.com/tools/table",
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "table-convert",
+          "name": "CSV / TSV / JSON / XLSX çevir",
+          "path": "#convert",
+          "keywords": [
+            "csv",
+            "tsv",
+            "json",
+            "xlsx",
+            "excel",
+            "cədvəl",
+            "cedvel",
+            "data",
+            "table"
+          ]
+        },
+        {
+          "id": "table-clean",
+          "name": "Dublikat sil və filtrlə",
+          "path": "#clean",
+          "keywords": [
+            "duplicate",
+            "dublikat",
+            "təmizlə",
+            "filter",
+            "sort"
+          ]
+        },
+        {
+          "id": "table-columns",
+          "name": "Sütun ayır və birləşdir",
+          "path": "#columns",
+          "keywords": [
+            "column",
+            "sütun",
+            "sutun",
+            "split",
+            "merge"
+          ]
+        },
+        {
+          "id": "table-split",
+          "name": "Böyük cədvəli böl",
+          "path": "#split",
+          "keywords": [
+            "split",
+            "böl",
+            "bol",
+            "chunk"
+          ]
+        }
+      ],
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/table-tools.zip",
+      "bundleBytes": 13339,
+      "bundleSha256": "66301b517c046afa7a8dc00ea2f1329eb7f8dc1b7b884047da86b218dbfdb490"
+    },
+    {
+      "id": "doc-converter",
+      "name": "Sənəd Çeviricisi",
+      "subtitle": "DOCX, Markdown, HTML, RTF və TXT çevirmə",
+      "categoryId": "documents",
+      "accentColor": "#3B82F6",
+      "icon": "doc-convert",
+      "version": "1.0.0",
+      "fallbackWebUrl": "https://nibrascode.com/tools/doc-converter",
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "doc-md-html",
+          "name": "Markdown ↔ HTML ↔ TXT",
+          "path": "#md",
+          "keywords": [
+            "markdown",
+            "md",
+            "html",
+            "txt",
+            "sənəd",
+            "sened",
+            "convert"
+          ]
+        },
+        {
+          "id": "doc-docx",
+          "name": "DOCX mətn çıxar",
+          "path": "#docx",
+          "keywords": [
+            "docx",
+            "word",
+            "extract",
+            "çıxar"
+          ]
+        },
+        {
+          "id": "doc-rtf",
+          "name": "RTF təmiz mətn",
+          "path": "#rtf",
+          "keywords": [
+            "rtf",
+            "plain text",
+            "təmiz mətn"
+          ]
+        }
+      ],
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/doc-converter.zip",
+      "bundleBytes": 11299,
+      "bundleSha256": "6b9570c641ef0556f915703ee316edc7d4d9f217df12790c319559f13330cb36"
+    },
+    {
+      "id": "barcode-tools",
+      "name": "Barkod Alətləri",
+      "subtitle": "EAN-13, Code 128, Code 39, UPC-A yaratma və etiket",
+      "categoryId": "codes",
+      "accentColor": "#F59E0B",
+      "icon": "barcode",
+      "version": "1.0.0",
+      "fallbackWebUrl": "https://nibrascode.com/tools/barcode",
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "barcode-gen",
+          "name": "Barkod yarat (EAN-13, Code 128)",
+          "path": "#gen",
+          "keywords": [
+            "barcode",
+            "barkod",
+            "ean13",
+            "code128",
+            "code39",
+            "upc"
+          ]
+        },
+        {
+          "id": "barcode-check",
+          "name": "Yoxlama rəqəmi (Check digit)",
+          "path": "#check",
+          "keywords": [
+            "check digit",
+            "ean",
+            "upc",
+            "isbn",
+            "yoxlama"
+          ]
+        },
+        {
+          "id": "barcode-batch",
+          "name": "Toplu etiket vərəqi",
+          "path": "#batch",
+          "keywords": [
+            "batch",
+            "label",
+            "etiket",
+            "toplu"
+          ]
+        },
+        {
+          "id": "barcode-scan",
+          "name": "Barkod oxu",
+          "path": "#scan",
+          "keywords": [
+            "scan",
+            "oxu",
+            "decode"
+          ]
+        }
+      ],
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/barcode-tools.zip",
+      "bundleBytes": 11302,
+      "bundleSha256": "949f41ad6c968fc7690bdab1f74a1f7e0e2dddd5a95cfb150440b5fd4e7d71b3"
+    },
+    {
+      "id": "crypto-hash-tools",
+      "name": "Şifrələmə və Hash Alətləri",
+      "subtitle": "AES-256-GCM şifrələmə, SHA-256/MD5 hash, Base64 və Hex",
+      "categoryId": "utilities",
+      "accentColor": "#8B5CF6",
+      "icon": "shield",
+      "version": "1.0.0",
+      "fallbackWebUrl": "https://nibrascode.com/tools/crypto",
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "crypto-aes",
+          "name": "AES-256-GCM şifrələ / aç",
+          "path": "#aes",
+          "keywords": [
+            "aes",
+            "encrypt",
+            "decrypt",
+            "şifrələ",
+            "sifrele",
+            "crypto"
+          ]
+        },
+        {
+          "id": "crypto-hash",
+          "name": "SHA-256 / SHA-512 / MD5 hash",
+          "path": "#hash",
+          "keywords": [
+            "sha256",
+            "sha512",
+            "sha1",
+            "md5",
+            "hash",
+            "checksum",
+            "bütövlük"
+          ]
+        },
+        {
+          "id": "crypto-encode",
+          "name": "Base64 / Hex çevirici",
+          "path": "#encode",
+          "keywords": [
+            "base64",
+            "hex",
+            "encode",
+            "decode"
+          ]
+        }
+      ],
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/crypto-hash-tools.zip",
+      "bundleBytes": 10203,
+      "bundleSha256": "916ba090566a03d6ee86b2f8adf5036da214324f80b687e98fe6f66f34bd2250"
+    },
+    {
+      "id": "metadata-tools",
+      "name": "Metadata və EXIF Alətləri",
+      "subtitle": "Foto, PDF və media EXIF/GPS məlumatını oxu və sil",
+      "categoryId": "media",
+      "accentColor": "#EC4899",
+      "icon": "metadata",
+      "version": "1.0.0",
+      "fallbackWebUrl": "https://nibrascode.com/tools/metadata",
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "meta-inspect",
+          "name": "EXIF, GPS və metadata oxu",
+          "path": "#inspect",
+          "keywords": [
+            "exif",
+            "gps",
+            "metadata",
+            "kamera",
+            "camera",
+            "pdf",
+            "id3"
+          ]
+        },
+        {
+          "id": "meta-strip",
+          "name": "EXIF və GPS-i tam sil",
+          "path": "#strip",
+          "keywords": [
+            "strip",
+            "scrub",
+            "clean",
+            "təmizlə",
+            "məxfilik",
+            "privacy"
+          ]
+        }
+      ],
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/metadata-tools.zip",
+      "bundleBytes": 10138,
+      "bundleSha256": "df2804139c479152119c5916ba3868b6d87c5adefc051b5998e93e49b3d4b325"
+    },
+    {
+      "id": "subtitle-tools",
+      "name": "Altyazı Alətləri",
+      "subtitle": "SRT, WebVTT, ASS çevirmə, vaxt sürüşdürmə və birləşdirmə",
+      "categoryId": "media",
+      "accentColor": "#06B6D4",
+      "icon": "subtitle",
+      "version": "1.0.0",
+      "fallbackWebUrl": "https://nibrascode.com/tools/subtitle",
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "sub-convert",
+          "name": "SRT ↔ WebVTT ↔ ASS çevir",
+          "path": "#convert",
+          "keywords": [
+            "srt",
+            "vtt",
+            "webvtt",
+            "ass",
+            "altyazı",
+            "altyazi",
+            "subtitle"
+          ]
+        },
+        {
+          "id": "sub-sync",
+          "name": "Vaxt sürüşdürmə (Sync)",
+          "path": "#sync",
+          "keywords": [
+            "sync",
+            "shift",
+            "sürüşdür",
+            "delay",
+            "offset"
+          ]
+        },
+        {
+          "id": "sub-merge",
+          "name": "İki altyazını birləşdir",
+          "path": "#merge",
+          "keywords": [
+            "merge",
+            "birləşdir",
+            "dual"
+          ]
+        },
+        {
+          "id": "sub-text",
+          "name": "Təmiz mətn çıxar",
+          "path": "#text",
+          "keywords": [
+            "transcript",
+            "text",
+            "mətn"
+          ]
+        }
+      ],
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/subtitle-tools.zip",
+      "bundleBytes": 9288,
+      "bundleSha256": "ab9176b77a4286cebd65ea986337ed9eeb36e29cbec273a6e1b7fbeef876dc47"
+    },
+    {
+      "id": "vector-icon-tools",
+      "name": "Vektor və İkon Alətləri",
+      "subtitle": "SVG sıxma, çoxölçülü ICO/PNG ikon dəsti və PNG→SVG",
+      "categoryId": "media",
+      "accentColor": "#A855F7",
+      "icon": "vector",
+      "version": "1.0.0",
+      "fallbackWebUrl": "https://nibrascode.com/tools/vector",
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "vec-svg",
+          "name": "SVG sıx və optimallaşdır",
+          "path": "#svg",
+          "keywords": [
+            "svg",
+            "minify",
+            "optimize",
+            "vektor",
+            "vector"
+          ]
+        },
+        {
+          "id": "vec-ico",
+          "name": "ICO / PNG ikon dəsti",
+          "path": "#ico",
+          "keywords": [
+            "ico",
+            "favicon",
+            "icon",
+            "ikon",
+            "png",
+            "webp"
+          ]
+        },
+        {
+          "id": "vec-trace",
+          "name": "Şəkildən SVG yarat",
+          "path": "#trace",
+          "keywords": [
+            "png to svg",
+            "trace",
+            "svg"
+          ]
+        }
+      ],
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/vector-icon-tools.zip",
+      "bundleBytes": 11751,
+      "bundleSha256": "352b9026c86e8d35d625e44c5462c5abf1883a7ec240c98803ca3dc3d3e05247"
+    },
+    {
+      "id": "ebook-tools",
+      "name": "E-Kitab Alətləri",
+      "subtitle": "EPUB və FB2 oxuma, metadata redaktə və çevirmə",
+      "categoryId": "documents",
+      "accentColor": "#D97706",
+      "icon": "ebook",
+      "version": "1.0.0",
+      "fallbackWebUrl": "https://nibrascode.com/tools/ebook",
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "ebook-read",
+          "name": "EPUB / FB2 oxu və mətn çıxar",
+          "path": "#read",
+          "keywords": [
+            "epub",
+            "fb2",
+            "ebook",
+            "kitab",
+            "book"
+          ]
+        },
+        {
+          "id": "ebook-meta",
+          "name": "Metadata redaktə et",
+          "path": "#meta",
+          "keywords": [
+            "metadata",
+            "author",
+            "müəllif",
+            "title"
+          ]
+        },
+        {
+          "id": "ebook-create",
+          "name": "Mətndən EPUB / FB2 yarat",
+          "path": "#create",
+          "keywords": [
+            "create epub",
+            "txt to epub",
+            "fb2"
+          ]
+        }
+      ],
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/ebook-tools.zip",
+      "bundleBytes": 11824,
+      "bundleSha256": "8ef46f4392bfcf4af43a0a010cf75c14b9747e3ef32b201ce31280ac3bd81fa4"
+    },
+    {
+      "id": "font-tools",
+      "name": "Şrift Alətləri",
+      "subtitle": "TTF, OTF, WOFF2 önizləmə, Azərbaycan hərfləri testi və CSS",
+      "categoryId": "codes",
+      "accentColor": "#E11D48",
+      "icon": "font",
+      "version": "1.0.0",
+      "fallbackWebUrl": "https://nibrascode.com/tools/font",
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "font-preview",
+          "name": "Şrift önizləməsi və meta",
+          "path": "#preview",
+          "keywords": [
+            "font",
+            "şrift",
+            "srift",
+            "ttf",
+            "otf",
+            "woff",
+            "woff2"
+          ]
+        },
+        {
+          "id": "font-az",
+          "name": "Azərbaycan hərfləri yoxlaması",
+          "path": "#az",
+          "keywords": [
+            "ə",
+            "ğ",
+            "ş",
+            "ç",
+            "ö",
+            "ü",
+            "ı",
+            "azerbaijani",
+            "azərbaycan"
+          ]
+        },
+        {
+          "id": "font-css",
+          "name": "CSS @font-face və Base64",
+          "path": "#css",
+          "keywords": [
+            "css",
+            "font-face",
+            "base64"
+          ]
+        }
+      ],
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/font-tools.zip",
+      "bundleBytes": 9925,
+      "bundleSha256": "35e60bec2344e6ae126c824f1ec6921ff44e8b61f655dfaf8bd5ce2af48c5567"
+    },
+    {
+      "id": "file-diff-tools",
+      "name": "Fayl Müqayisə və Bölücü",
+      "subtitle": "Mətn/fayl fərqi (Diff), böyük faylı bölmə və birləşdirmə",
+      "categoryId": "productivity",
+      "accentColor": "#0EA5E9",
+      "icon": "diff",
+      "version": "1.0.0",
+      "fallbackWebUrl": "https://nibrascode.com/tools/diff",
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "diff-text",
+          "name": "Mətn və fayl fərqi (Diff)",
+          "path": "#diff",
+          "keywords": [
+            "diff",
+            "compare",
+            "fərq",
+            "ferq",
+            "müqayisə",
+            "muqayise"
+          ]
+        },
+        {
+          "id": "diff-split",
+          "name": "Faylı hissələrə böl",
+          "path": "#split",
+          "keywords": [
+            "split",
+            "böl",
+            "bol",
+            "chunk",
+            "part"
+          ]
+        },
+        {
+          "id": "diff-merge",
+          "name": "Hissələri birləşdir",
+          "path": "#merge",
+          "keywords": [
+            "merge",
+            "join",
+            "birləşdir",
+            "sha256"
+          ]
+        }
+      ],
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/file-diff-tools.zip",
+      "bundleBytes": 10791,
+      "bundleSha256": "6052bb095682b5677fac0ef814ac8bbce34559f298dac39773ec93490c98e9bb"
+    },
+    {
+      "id": "dev-format-tools",
+      "name": "Format və Kodlaşdırma Alətləri",
+      "subtitle": "JSON, YAML, XML çevirmə, Regex testi, JWT və URL/HTML",
+      "categoryId": "codes",
+      "accentColor": "#6366F1",
+      "icon": "braces",
+      "version": "1.0.0",
+      "fallbackWebUrl": "https://nibrascode.com/tools/format",
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "fmt-json",
+          "name": "JSON / YAML / XML çevir",
+          "path": "#format",
+          "keywords": [
+            "json",
+            "yaml",
+            "xml",
+            "format",
+            "minify",
+            "validate"
+          ]
+        },
+        {
+          "id": "fmt-regex",
+          "name": "Regex test aləti",
+          "path": "#regex",
+          "keywords": [
+            "regex",
+            "regexp",
+            "match",
+            "pattern"
+          ]
+        },
+        {
+          "id": "fmt-jwt",
+          "name": "JWT deşifrə et",
+          "path": "#jwt",
+          "keywords": [
+            "jwt",
+            "token",
+            "decode",
+            "payload"
+          ]
+        },
+        {
+          "id": "fmt-codec",
+          "name": "URL / HTML / Unicode",
+          "path": "#codec",
+          "keywords": [
+            "url",
+            "html",
+            "unicode",
+            "escape",
+            "encode",
+            "decode"
+          ]
+        }
+      ],
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/dev-format-tools.zip",
+      "bundleBytes": 10082,
+      "bundleSha256": "e4943d38dd0634afe4e072260741a4cf5151a2bf393bd7f60a7093c7dcc74ae6"
+    },
+    {
+      "id": "network-tools",
+      "name": "Şəbəkə Alətləri",
+      "subtitle": "IPv4/IPv6 Subnet, CIDR, URL/Port analizi və HTTP arayışı",
+      "categoryId": "utilities",
+      "accentColor": "#14B8A6",
+      "icon": "network",
+      "version": "1.0.0",
+      "fallbackWebUrl": "https://nibrascode.com/tools/network",
+      "sharedAssetIds": [],
+      "status": "available",
+      "tools": [
+        {
+          "id": "net-subnet",
+          "name": "IPv4 CIDR və Subnet",
+          "path": "#subnet",
+          "keywords": [
+            "ip",
+            "ipv4",
+            "ipv6",
+            "cidr",
+            "subnet",
+            "mask",
+            "şəbəkə",
+            "sebeke"
+          ]
+        },
+        {
+          "id": "net-url",
+          "name": "URL və Port analizi",
+          "path": "#url",
+          "keywords": [
+            "url",
+            "port",
+            "utm",
+            "tracker",
+            "clean"
+          ]
+        },
+        {
+          "id": "net-http",
+          "name": "HTTP status və PEM arayışı",
+          "path": "#http",
+          "keywords": [
+            "http",
+            "status",
+            "header",
+            "ssl",
+            "tls",
+            "pem",
+            "dns"
+          ]
+        }
+      ],
+      "bundleUrl": "https://assets.nibrascode.com/tools/packs/network-tools.zip",
+      "bundleBytes": 9799,
+      "bundleSha256": "d5dafbbd074dfd2997c8248e1d68da70b00dc88dbd4877663682608b577587e6"
     }
   ]
 }
