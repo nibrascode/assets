@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "updatedAt": "2026-12-18T16:00:00Z",
+  "updatedAt": "2026-12-19T17:00:00Z",
   "manifestUrl": "https://assets.nibrascode.com/tools/manifest.json",
   "categories": [
     {
@@ -531,10 +531,10 @@
       "categoryId": "documents",
       "accentColor": "#E5484D",
       "icon": "pdf",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/pdf-tools.zip",
       "fallbackWebUrl": "https://nibrascode.com/pdf",
-      "bundleBytes": 10949,
+      "bundleBytes": 15757,
       "sharedAssetIds": [
         "font-dejavu",
         "font-dejavu-bold",
@@ -855,7 +855,7 @@
           ]
         }
       ],
-      "bundleSha256": "209a48afca8b3081af8fb4700bd72ce61d06378276d8c93c5c604683fc1f8e02"
+      "bundleSha256": "30a8bab93302cf64087911eabbe9e48538e66ece0d4e13185a3a6c987ec1db87"
     },
     {
       "id": "ocr-tools",
@@ -864,10 +864,10 @@
       "categoryId": "documents",
       "accentColor": "#EAB308",
       "icon": "ocr",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/ocr-tools.zip",
       "fallbackWebUrl": "https://nibrascode.com/pdf/ocr",
-      "bundleBytes": 8171,
+      "bundleBytes": 8624,
       "sharedAssetIds": [
         "ocr-core-wasm",
         "ocr-worker"
@@ -897,7 +897,7 @@
           ]
         }
       ],
-      "bundleSha256": "f79b54c2a20d98c14d4774139df206b82f5becc781ca8f485ab5ea63a6377e60"
+      "bundleSha256": "cbcd0287a5531f6570bec7849d9c3b16cde76d3666d70b9b4297a6df90f5455d"
     },
     {
       "id": "scanner-tools",
@@ -906,10 +906,10 @@
       "categoryId": "documents",
       "accentColor": "#F97316",
       "icon": "scanner",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/scanner-tools.zip",
       "fallbackWebUrl": "https://nibrascode.com/pdf/scan",
-      "bundleBytes": 10573,
+      "bundleBytes": 13349,
       "sharedAssetIds": [
         "ocr-core-wasm",
         "ocr-worker",
@@ -974,7 +974,7 @@
           ]
         }
       ],
-      "bundleSha256": "85770c89d2dbbd24ece81ecbb7572fc29f6c10b222e0675c98249b61de8cc6c5"
+      "bundleSha256": "d7d35982db60e7e548d7bff6da1e777c1fb3cca8c6575929f6212cd480f0d0a7"
     },
     {
       "id": "archive-tools",
@@ -983,10 +983,10 @@
       "categoryId": "documents",
       "accentColor": "#D97706",
       "icon": "archive",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/archive-tools.zip",
       "fallbackWebUrl": "https://nibrascode.com/zip",
-      "bundleBytes": 10434,
+      "bundleBytes": 10887,
       "sharedAssetIds": [],
       "status": "available",
       "tools": [
@@ -1023,7 +1023,7 @@
           ]
         }
       ],
-      "bundleSha256": "c39d643f2f62ac1caaf57fd9eb8348fa6cc62ec443076a870f08a4e4edb7af88"
+      "bundleSha256": "4ffd4e45b1fc1a5eeadd1e667ed86a4d1a4c2332fff229df7c9fdb8ab5ece952"
     },
     {
       "id": "image-tools",
@@ -1032,10 +1032,10 @@
       "categoryId": "media",
       "accentColor": "#10B981",
       "icon": "image",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/image-tools.zip",
       "fallbackWebUrl": "https://nibrascode.com/image",
-      "bundleBytes": 9273,
+      "bundleBytes": 9758,
       "sharedAssetIds": [],
       "status": "available",
       "tools": [
@@ -1091,7 +1091,7 @@
           ]
         }
       ],
-      "bundleSha256": "672877645e0c0be970400deefd7dc98a135041028957d70da0b778b26999c6c4"
+      "bundleSha256": "7aca33002d16b56ce64d79f3dea5bdfeafa0a125cbf3c7ad6e19f168f9514593"
     },
     {
       "id": "video-tools",
@@ -1100,10 +1100,10 @@
       "categoryId": "media",
       "accentColor": "#2F6BFF",
       "icon": "video",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/video-tools.zip",
       "fallbackWebUrl": "https://nibrascode.com/video",
-      "bundleBytes": 8068,
+      "bundleBytes": 8521,
       "sharedAssetIds": [
         "ffmpeg-core-js",
         "ffmpeg-core-wasm"
@@ -1185,7 +1185,7 @@
           ]
         }
       ],
-      "bundleSha256": "098772cea6087dfa1e6b6302c33e0430f5d11e81fbc9aee583ff35a80699de79"
+      "bundleSha256": "dbb27b6d8854835ad53ae1e21fe3fb96fbe4d99db99e6a1d1cb5a73d39e79d07"
     },
     {
       "id": "audio-tools",
@@ -1194,10 +1194,10 @@
       "categoryId": "media",
       "accentColor": "#EC4899",
       "icon": "audio",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/audio-tools.zip",
       "fallbackWebUrl": "https://nibrascode.com/audio",
-      "bundleBytes": 9090,
+      "bundleBytes": 9543,
       "sharedAssetIds": [
         "ffmpeg-core-js",
         "ffmpeg-core-wasm"
@@ -1248,7 +1248,7 @@
           ]
         }
       ],
-      "bundleSha256": "685e3f7dbfd39c7a08282e9a4f2efaf6fd518fed33fc77fff98c281b40a67049"
+      "bundleSha256": "23bc81f9f2252d26b33a27961fdf8211c59d478971c1f4672a360f3d4cf874e0"
     },
     {
       "id": "qr-tools",
@@ -1257,10 +1257,10 @@
       "categoryId": "codes",
       "accentColor": "#8B5CF6",
       "icon": "qr",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/qr-tools.zip",
       "fallbackWebUrl": "https://nibrascode.com/qr",
-      "bundleBytes": 12136,
+      "bundleBytes": 12589,
       "sharedAssetIds": [],
       "status": "available",
       "tools": [
@@ -1328,7 +1328,7 @@
           ]
         }
       ],
-      "bundleSha256": "b9c855a80ee7860443e5e10e9888e4fc8ae0c8cf46709bcbfd0a46fe9df20f1d"
+      "bundleSha256": "9f2cfed1adddc00fe628965ed38d2bc6c29706de516bd76b054ff8fe29bcf224"
     },
     {
       "id": "codelab-tools",
@@ -1337,10 +1337,10 @@
       "categoryId": "codes",
       "accentColor": "#06B6D4",
       "icon": "code",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/codelab-tools.zip",
       "fallbackWebUrl": "https://nibrascode.com/studio",
-      "bundleBytes": 8902,
+      "bundleBytes": 9355,
       "sharedAssetIds": [],
       "status": "available",
       "tools": [
@@ -1377,7 +1377,7 @@
           ]
         }
       ],
-      "bundleSha256": "6459c63dd1b60ff3094e0f078dbe812bef206ce87c3468513d9cfa974f3a6238"
+      "bundleSha256": "dd72b479071e2097e4b6b25f5077350a8d702c62e57fe5c2c22c795a1b3199c3"
     },
     {
       "id": "notes-planner-tools",
@@ -1386,10 +1386,10 @@
       "categoryId": "productivity",
       "accentColor": "#F59E0B",
       "icon": "notes",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/notes-planner-tools.zip",
       "fallbackWebUrl": "https://nibrascode.com/planner",
-      "bundleBytes": 8947,
+      "bundleBytes": 9400,
       "sharedAssetIds": [],
       "status": "available",
       "tools": [
@@ -1426,7 +1426,7 @@
           ]
         }
       ],
-      "bundleSha256": "42298540c294df7b4284962576a9f7c8997664ea41c1a14469b4e5b9e361d143"
+      "bundleSha256": "586d7548c2d371e9e0896429d1dbebcc131f94221081fea4e4a26453bb61139f"
     },
     {
       "id": "text-tools",
@@ -1435,10 +1435,10 @@
       "categoryId": "productivity",
       "accentColor": "#3B82F6",
       "icon": "text",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/text-tools.zip",
       "fallbackWebUrl": "https://nibrascode.com/soz-sayi",
-      "bundleBytes": 8944,
+      "bundleBytes": 9397,
       "sharedAssetIds": [],
       "status": "available",
       "tools": [
@@ -1487,7 +1487,7 @@
           ]
         }
       ],
-      "bundleSha256": "3944c5784339985f7f06f5046c82f60d5847e4da1be457aa725426a06190842a"
+      "bundleSha256": "033b46aa942642d70af4da8bd6126d7420a7ba0d1d43f6f9d456137577b495e0"
     },
     {
       "id": "converter-tools",
@@ -1496,10 +1496,10 @@
       "categoryId": "productivity",
       "accentColor": "#14B8A6",
       "icon": "converter",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/converter-tools.zip",
       "fallbackWebUrl": "https://nibrascode.com/calc",
-      "bundleBytes": 8819,
+      "bundleBytes": 9272,
       "sharedAssetIds": [],
       "status": "available",
       "tools": [
@@ -1529,7 +1529,7 @@
           ]
         }
       ],
-      "bundleSha256": "06d478ca02b2af55b9efcce78bd9e698ee0e4769cda88e5621abb4010f33b484"
+      "bundleSha256": "e2a3621a24dedb1feafac66c0322095012a6aa36f03b4d545ee406dca311ab2b"
     },
     {
       "id": "password-tools",
@@ -1538,10 +1538,10 @@
       "categoryId": "utilities",
       "accentColor": "#22C55E",
       "icon": "password",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/password-tools.zip",
       "fallbackWebUrl": "https://nibrascode.com/calc",
-      "bundleBytes": 9021,
+      "bundleBytes": 9474,
       "sharedAssetIds": [],
       "status": "available",
       "tools": [
@@ -1568,7 +1568,7 @@
           ]
         }
       ],
-      "bundleSha256": "ffeaecf7b40a9fde305449dfccb8785643911329c6a44bb365964e3b48683f25"
+      "bundleSha256": "ffe8d4c44db35ee25fdc492f7d0c90148a3094300c769f91d9c5cb8d521ba79a"
     },
     {
       "id": "cleaner-tools",
@@ -1577,10 +1577,10 @@
       "categoryId": "utilities",
       "accentColor": "#EF4444",
       "icon": "cleaner",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/cleaner-tools.zip",
       "fallbackWebUrl": "https://nibrascode.com/filecheck",
-      "bundleBytes": 8360,
+      "bundleBytes": 8813,
       "sharedAssetIds": [],
       "status": "available",
       "tools": [
@@ -1607,7 +1607,7 @@
           ]
         }
       ],
-      "bundleSha256": "b22ea9f3e7bec30bdf1e992f6f0e043a0dbb2586f59928048c02af42f731acff"
+      "bundleSha256": "9de4f836caef9a7faa60f86c6e526f742e961fe96615fdaee493c2fb83d56d05"
     },
     {
       "id": "device-info-tools",
@@ -1616,10 +1616,10 @@
       "categoryId": "utilities",
       "accentColor": "#6366F1",
       "icon": "device",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/device-info-tools.zip",
       "fallbackWebUrl": "https://nibrascode.com/telefon",
-      "bundleBytes": 7913,
+      "bundleBytes": 8366,
       "sharedAssetIds": [],
       "status": "available",
       "tools": [
@@ -1648,7 +1648,7 @@
           ]
         }
       ],
-      "bundleSha256": "26aeff25ba29af99367a619803c9bab91232347b15c1d21555f6d44f790a9958"
+      "bundleSha256": "00482eb502283c3323289b66a583da3a0a608103bee56f0257c77c236fb1a490"
     },
     {
       "id": "table-tools",
@@ -1657,7 +1657,7 @@
       "categoryId": "documents",
       "accentColor": "#10B981",
       "icon": "table",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "fallbackWebUrl": "https://nibrascode.com/tools/table",
       "sharedAssetIds": [],
       "status": "available",
@@ -1715,8 +1715,8 @@
         }
       ],
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/table-tools.zip",
-      "bundleBytes": 13339,
-      "bundleSha256": "66301b517c046afa7a8dc00ea2f1329eb7f8dc1b7b884047da86b218dbfdb490"
+      "bundleBytes": 15903,
+      "bundleSha256": "9ce31a267a94132abac2fb75872bbd1d4d5409c196482501fd49aa2fac1ad046"
     },
     {
       "id": "doc-converter",
@@ -1725,7 +1725,7 @@
       "categoryId": "documents",
       "accentColor": "#3B82F6",
       "icon": "doc-convert",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "fallbackWebUrl": "https://nibrascode.com/tools/doc-converter",
       "sharedAssetIds": [],
       "status": "available",
@@ -1767,8 +1767,8 @@
         }
       ],
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/doc-converter.zip",
-      "bundleBytes": 11299,
-      "bundleSha256": "6b9570c641ef0556f915703ee316edc7d4d9f217df12790c319559f13330cb36"
+      "bundleBytes": 13152,
+      "bundleSha256": "f279a96d432aa1d9ad3159744a1020eb6d813ea2a938c0841119c5b9c23c9368"
     },
     {
       "id": "barcode-tools",
@@ -1777,7 +1777,7 @@
       "categoryId": "codes",
       "accentColor": "#F59E0B",
       "icon": "barcode",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "fallbackWebUrl": "https://nibrascode.com/tools/barcode",
       "sharedAssetIds": [],
       "status": "available",
@@ -1830,8 +1830,8 @@
         }
       ],
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/barcode-tools.zip",
-      "bundleBytes": 11302,
-      "bundleSha256": "949f41ad6c968fc7690bdab1f74a1f7e0e2dddd5a95cfb150440b5fd4e7d71b3"
+      "bundleBytes": 11755,
+      "bundleSha256": "ff0168ce5e1427d7b007a436841ed8489a79e0471a103cda8dbacd93c1fc8faa"
     },
     {
       "id": "crypto-hash-tools",
@@ -1840,7 +1840,7 @@
       "categoryId": "utilities",
       "accentColor": "#8B5CF6",
       "icon": "shield",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "fallbackWebUrl": "https://nibrascode.com/tools/crypto",
       "sharedAssetIds": [],
       "status": "available",
@@ -1885,8 +1885,8 @@
         }
       ],
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/crypto-hash-tools.zip",
-      "bundleBytes": 10203,
-      "bundleSha256": "916ba090566a03d6ee86b2f8adf5036da214324f80b687e98fe6f66f34bd2250"
+      "bundleBytes": 10656,
+      "bundleSha256": "3732375f4aa5b76acf63eade05bdc57e73a047070150b72a16f6d5dc7b838a7f"
     },
     {
       "id": "metadata-tools",
@@ -1895,7 +1895,7 @@
       "categoryId": "media",
       "accentColor": "#EC4899",
       "icon": "metadata",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "fallbackWebUrl": "https://nibrascode.com/tools/metadata",
       "sharedAssetIds": [],
       "status": "available",
@@ -1929,8 +1929,8 @@
         }
       ],
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/metadata-tools.zip",
-      "bundleBytes": 10138,
-      "bundleSha256": "df2804139c479152119c5916ba3868b6d87c5adefc051b5998e93e49b3d4b325"
+      "bundleBytes": 10591,
+      "bundleSha256": "235d9a778128206a55f7b6e4f15b2fef75adf2b6c058d22adf93daf3335bd6c7"
     },
     {
       "id": "subtitle-tools",
@@ -1939,7 +1939,7 @@
       "categoryId": "media",
       "accentColor": "#06B6D4",
       "icon": "subtitle",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "fallbackWebUrl": "https://nibrascode.com/tools/subtitle",
       "sharedAssetIds": [],
       "status": "available",
@@ -1992,8 +1992,8 @@
         }
       ],
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/subtitle-tools.zip",
-      "bundleBytes": 9288,
-      "bundleSha256": "ab9176b77a4286cebd65ea986337ed9eeb36e29cbec273a6e1b7fbeef876dc47"
+      "bundleBytes": 9741,
+      "bundleSha256": "2630fbddce3562f6ee1340b5a93b69ca5c7f231b7a79a85a73881832c0e8261e"
     },
     {
       "id": "vector-icon-tools",
@@ -2002,7 +2002,7 @@
       "categoryId": "media",
       "accentColor": "#A855F7",
       "icon": "vector",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "fallbackWebUrl": "https://nibrascode.com/tools/vector",
       "sharedAssetIds": [],
       "status": "available",
@@ -2044,8 +2044,8 @@
         }
       ],
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/vector-icon-tools.zip",
-      "bundleBytes": 11751,
-      "bundleSha256": "352b9026c86e8d35d625e44c5462c5abf1883a7ec240c98803ca3dc3d3e05247"
+      "bundleBytes": 12204,
+      "bundleSha256": "afd374e7228fa063480e66107cb5afa65e1d0d9d59c6bab9e9b3d0f207c764ba"
     },
     {
       "id": "ebook-tools",
@@ -2054,7 +2054,7 @@
       "categoryId": "documents",
       "accentColor": "#D97706",
       "icon": "ebook",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "fallbackWebUrl": "https://nibrascode.com/tools/ebook",
       "sharedAssetIds": [],
       "status": "available",
@@ -2094,8 +2094,8 @@
         }
       ],
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/ebook-tools.zip",
-      "bundleBytes": 11824,
-      "bundleSha256": "8ef46f4392bfcf4af43a0a010cf75c14b9747e3ef32b201ce31280ac3bd81fa4"
+      "bundleBytes": 12299,
+      "bundleSha256": "b3510d3a3470aa6ac61ba4159b3d4bfe5ff8785ff85d3194bd4c5e88c047a467"
     },
     {
       "id": "font-tools",
@@ -2104,7 +2104,7 @@
       "categoryId": "codes",
       "accentColor": "#E11D48",
       "icon": "font",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "fallbackWebUrl": "https://nibrascode.com/tools/font",
       "sharedAssetIds": [],
       "status": "available",
@@ -2151,8 +2151,8 @@
         }
       ],
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/font-tools.zip",
-      "bundleBytes": 9925,
-      "bundleSha256": "35e60bec2344e6ae126c824f1ec6921ff44e8b61f655dfaf8bd5ce2af48c5567"
+      "bundleBytes": 10436,
+      "bundleSha256": "b448080dbbbb7349d1aa18cbde21c8789d95496e7680ccb54889263c9d3a0c65"
     },
     {
       "id": "file-diff-tools",
@@ -2161,7 +2161,7 @@
       "categoryId": "productivity",
       "accentColor": "#0EA5E9",
       "icon": "diff",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "fallbackWebUrl": "https://nibrascode.com/tools/diff",
       "sharedAssetIds": [],
       "status": "available",
@@ -2204,8 +2204,8 @@
         }
       ],
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/file-diff-tools.zip",
-      "bundleBytes": 10791,
-      "bundleSha256": "6052bb095682b5677fac0ef814ac8bbce34559f298dac39773ec93490c98e9bb"
+      "bundleBytes": 11244,
+      "bundleSha256": "b3fbe76009b1db78d436f63c3a6c200d3500b2c00de421c36220408a35422fe1"
     },
     {
       "id": "dev-format-tools",
@@ -2214,7 +2214,7 @@
       "categoryId": "codes",
       "accentColor": "#6366F1",
       "icon": "braces",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "fallbackWebUrl": "https://nibrascode.com/tools/format",
       "sharedAssetIds": [],
       "status": "available",
@@ -2269,8 +2269,8 @@
         }
       ],
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/dev-format-tools.zip",
-      "bundleBytes": 10082,
-      "bundleSha256": "e4943d38dd0634afe4e072260741a4cf5151a2bf393bd7f60a7093c7dcc74ae6"
+      "bundleBytes": 10535,
+      "bundleSha256": "d978b8169e3bd201f2ef5bd40505bc1cb4cf513c961c588c5d13ad1c7c58bc32"
     },
     {
       "id": "network-tools",
@@ -2279,7 +2279,7 @@
       "categoryId": "utilities",
       "accentColor": "#14B8A6",
       "icon": "network",
-      "version": "1.0.0",
+      "version": "2.0.0",
       "fallbackWebUrl": "https://nibrascode.com/tools/network",
       "sharedAssetIds": [],
       "status": "available",
@@ -2327,8 +2327,8 @@
         }
       ],
       "bundleUrl": "https://assets.nibrascode.com/tools/packs/network-tools.zip",
-      "bundleBytes": 9799,
-      "bundleSha256": "d5dafbbd074dfd2997c8248e1d68da70b00dc88dbd4877663682608b577587e6"
+      "bundleBytes": 10252,
+      "bundleSha256": "e0906579999b456088c83e0a268957b6bb763de03e15c6be90298cad3c602253"
     }
   ]
 }
